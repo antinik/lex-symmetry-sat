@@ -25,3 +25,12 @@ Quantifies search-tree collapse (`87.4%` branch reduction on `6x5` symmetric UNS
 ```bash
 python3 green_sat_benchmark.py 6
 ```
+
+## 3D Ising Spin-Glass Benchmarks & Compact RUP UNSAT Verifier
+- **`ising_3d_benchmark.py` (Task 7):** Deterministic $L \times L \times L$ periodic frustrated 3D Ising CNF generator with certified ground-state energy thresholds.
+- **`compact_unsat_verifier.py` (Task 8):** Zero-trust Reverse Unit Propagation (RUP) UNSAT proof certificate verifier grounded in Lean 4 module `M272` (`10.5281/zenodo.25255111`).
+
+```bash
+python3 ising_3d_benchmark.py 4
+python3 compact_unsat_verifier.py
+```
