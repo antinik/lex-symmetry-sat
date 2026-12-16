@@ -34,3 +34,11 @@ python3 green_sat_benchmark.py 6
 python3 ising_3d_benchmark.py 4
 python3 compact_unsat_verifier.py
 ```
+
+## Interactive Streamlit Visualizer (`streamlit_symmetry_demo.py` — Task 5)
+Run the interactive web demo to visualize search-tree collapse under Anchor $V_0$ pinning and `Lex-Leader` constraints:
+
+```bash
+pip install streamlit
+streamlit run streamlit_symmetry_demo.py
+```
