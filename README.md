@@ -42,3 +42,7 @@ Run the interactive web demo to visualize search-tree collapse under Anchor $V_0
 pip install streamlit
 streamlit run streamlit_symmetry_demo.py
 ```
+
+## Public Goods Funding & Verification
+- **Giveth Verified Page:** https://giveth.io/project/lex-symmetry-sat-lex-leader-sat-symmetry-breaking
+- **Drips Protocol:** Configured via `FUNDING.json`
