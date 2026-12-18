@@ -1,0 +1,15 @@
+name: Lex-Symmetry-SAT CI
+on: [push, pull_request]
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Run Lex-Leader, Green SAT, 3D Ising & RUP Verifier Tests
+        run: |
+          python3 green_sat_benchmark.py 5
+          python3 ising_3d_benchmark.py 3
+          python3 compact_unsat_verifier.py
